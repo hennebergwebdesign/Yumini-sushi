@@ -238,3 +238,5 @@ Rechtstexte, 404.
 14. **22.10.2026** Echte Fotos Bochum und Siegen eingesetzt, damit alle fünf Standorte mit Foto. Wasserzeichen Bochum und Personen auf dem Foto Siegen zur Klärung.
 
 Stand SEO: Das Impressum ist indexierbar (kein noindex) und steht in der Sitemap. Nicht wieder auf noindex setzen.
+
+**23.11.2026** Impressum: Abschnitt "Webdesign und Umsetzung" mit Agenturhinweis (Link auf thatsit.marketing, rel noopener). Footer: Hinweis "Made by That's it. Marketing" (target _blank, rel noopener) unter dem Copyright.
