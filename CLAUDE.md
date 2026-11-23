@@ -236,3 +236,5 @@ Rechtstexte, 404.
 12. **21.10.2026** Echte Fotos der Standorte Dortmund, Gelsenkirchen und Lüdenscheid auf Startseite (Standortkarten) und Standortseiten (Im Lokal, Vorschaubild) eingesetzt, Held der Standortseiten bleibt beim Sushi.
 13. **21.10.2026** Symbolbilder entfernt: Im Lokal mit Platzhalterflächen, Einblicke und Karriere mit echten Fotos der Standorte, Mobile Runde zusammengeführt.
 14. **22.10.2026** Echte Fotos Bochum und Siegen eingesetzt, damit alle fünf Standorte mit Foto. Wasserzeichen Bochum und Personen auf dem Foto Siegen zur Klärung.
+
+Stand SEO: Das Impressum ist indexierbar (kein noindex) und steht in der Sitemap. Nicht wieder auf noindex setzen.

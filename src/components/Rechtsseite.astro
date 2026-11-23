@@ -1,10 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 
-interface Props { titel: string; beschreibung: string; pfad: string; stand: string }
-const { titel, beschreibung, pfad, stand } = Astro.props;
+interface Props { titel: string; beschreibung: string; pfad: string; stand: string; noindex?: boolean }
+const { titel, beschreibung, pfad, stand, noindex = true } = Astro.props;
 ---
-<Base title={`${titel} | Yumini Japanese Sushi & Grill`} description={beschreibung} pfad={pfad} noindex mobilLeiste={false} autoReveal={false}>
+<Base title={`${titel} | Yumini Japanese Sushi & Grill`} description={beschreibung} pfad={pfad} noindex={noindex} mobilLeiste={false} autoReveal={false}>
   <section class="recht" aria-labelledby="r-title">
     <div class="wrap">
       <h1 id="r-title" class="display">{titel}</h1>
